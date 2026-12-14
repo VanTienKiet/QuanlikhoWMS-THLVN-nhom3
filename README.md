@@ -27,7 +27,7 @@
 ## Hướng dẫn cài đặt và chạy nhanh
 
 1. **Tải mã nguồn:** Tải toàn bộ dự án về máy và đặt vào thư mục `htdocs` của XAMPP theo đường dẫn:
-   C:\xampp\htdocs\quanlykho
+    C:\xampp\htdocs\quanlykho
 Khởi động máy chủ: Mở XAMPP Control Panel, bấm Start cho cả hai dịch vụ Apache và MySQL.
 
 Truy cập ứng dụng: Mở trình duyệt và truy cập địa chỉ:

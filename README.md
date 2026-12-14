@@ -33,6 +33,7 @@ Khởi động máy chủ: Mở XAMPP Control Panel, bấm Start cho cả hai d�
 
 Truy cập ứng dụng: Mở trình duyệt và truy cập địa chỉ:
 http://localhost/quanlykho/login.php
+
 (Hệ thống sẽ tự động tạo cơ sở dữ liệu quanlykho_db và các bảng liên quan ngay khi mở trang).
 
 🔑 Tài khoản đăng nhập mặc định

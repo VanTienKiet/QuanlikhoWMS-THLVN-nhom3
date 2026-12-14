@@ -25,7 +25,7 @@
 ---
 
 ## Hướng dẫn cài đặt và chạy nhanh
-1. **Tải mã nguồn:** Tải toàn bộ dự án về máy và đặt vào thư mục `htdocs` của XAMPP theo đường dẫn:
+**Tải mã nguồn:** Tải toàn bộ dự án về máy và đặt vào thư mục `htdocs` của XAMPP theo đường dẫn:
 
    C:\xampp\htdocs\quanlykho
 

@@ -36,7 +36,9 @@ http://localhost/quanlykho/login.php
 (Hệ thống sẽ tự động tạo cơ sở dữ liệu quanlykho_db và các bảng liên quan ngay khi mở trang).
 
 🔑 Tài khoản đăng nhập mặc định
+
 Tên đăng nhập: admin
+
 Mật khẩu: 123456
 
 (Ngoài ra, người dùng có thể bấm "Đăng ký ngay" tại màn hình đăng nhập để tự tạo tài khoản mới).

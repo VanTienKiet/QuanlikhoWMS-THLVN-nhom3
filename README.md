@@ -39,14 +39,18 @@ Tên đăng nhập: admin
 Mật khẩu: 123456
 
 (Ngoài ra, người dùng có thể bấm "Đăng ký ngay" tại màn hình đăng nhập để tự tạo tài khoản mới).
-📁 Cấu trúc thư mục:
-quanlykho/
-├── config.php      # Tự động khởi tạo CSDL, kết nối MySQL, Session & bảo vệ truy cập
-├── register.php    # Đăng ký tài khoản nhân viên kho mới
-├── login.php       # Xác thực đăng nhập hệ thống
-├── logout.php      # Đăng xuất và hủy phiên làm việc
-├── index.php       # Trang chủ Dashboard tổng quan & cảnh báo tồn kho
-├── products.php    # Quản lý danh mục sản phẩm & tìm kiếm nhanh
-├── import.php      # Lập phiếu nhập kho & lịch sử nhập
-├── export.php      # Lập phiếu xuất kho & lịch sử xuất
-└── README.md       # Tài liệu hướng dẫn dự án
+## 📁 Cấu trúc thư mục (`quanlykho/`)
+
+| Tên tệp | Chức năng đảm nhiệm |
+| :--- | :--- |
+| `config.php` | Tự động khởi tạo CSDL, kết nối MySQL, khởi tạo Session & bảo vệ truy cập |
+| `register.php` | Giao diện và logic xử lý đăng ký tài khoản nhân viên kho mới |
+| `login.php` | Giao diện và logic xác thực đăng nhập người dùng |
+| `logout.php` | Hủy phiên làm việc (Session) khi người dùng đăng xuất |
+| `index.php` | Trang chủ Dashboard thống kê tổng hợp và cảnh báo tồn kho |
+| `products.php` | Quản lý danh mục sản phẩm (Thêm, tìm kiếm nhanh, phân loại trạng thái, xóa) |
+| `import.php` | Lập phiếu nhập kho, tự động cộng dồn tồn kho & lưu lịch sử nhập |
+| `export.php` | Lập phiếu xuất kho, kiểm tra ràng buộc chống âm kho & lưu lịch sử xuất |
+| `README.md` | Tài liệu hướng dẫn cài đặt và giới thiệu dự án |
+
+---
